@@ -2,6 +2,7 @@ import { Encryption } from "@/components/main/encryption";
 import { Hero } from "@/components/main/hero";
 import { Projects } from "@/components/main/projects";
 import { Skills } from "@/components/main/skills";
+import { Experience } from "@/components/main/experience";
 
 export default function Home() {
   return (
@@ -10,6 +11,7 @@ export default function Home() {
         <Hero />
         <Skills />
         <Encryption />
+        <Experience />
         <Projects />
       </div>
     </main>

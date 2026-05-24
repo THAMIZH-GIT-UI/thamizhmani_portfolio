@@ -66,3 +66,37 @@
 html {
   scroll-behavior: smooth;
 }
+
+/* Typing cursor blink */
+@keyframes blink {
+  0%, 100% { border-color: transparent; }
+  50% { border-color: #22d3ee; }
+}
+.animate-blink {
+  animation: blink 1s step-end infinite;
+}
+
+/* Reverse spin for decorative ring */
+@keyframes reverse-spin {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
+.animate-reverse-spin {
+  animation: reverse-spin linear infinite;
+}
+
+/* Subtle float animation */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+/* CMS panel tab active indicator */
+.cms-tab-active {
+  border-bottom: 2px solid rgba(168, 85, 247, 1);
+  color: #d8b4fe;
+}
+
