@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { motion, Variants } from "framer-motion";
 import { useCMS } from "@/components/context/cms-context";
 import { AcademicCapIcon, BriefcaseIcon, TrophyIcon, StarIcon } from "@heroicons/react/24/solid";
 
@@ -12,14 +12,14 @@ export const Experience = () => {
   const { experiences, certifications } = cmsData;
 
   // Alternate side alignments for timeline items
-  const cardVariantsLeft = {
+  const cardVariantsLeft: Variants = {
     hidden: { opacity: 0, x: -50 },
-    visible: { opacity: 1, x: 0, transition: { duration: 0.6, ease: "easeOut" } },
+    visible: { opacity: 1, x: 0, transition: { duration: 0.6, ease: [0.25, 0.1, 0.25, 1] } },
   };
 
-  const cardVariantsRight = {
+  const cardVariantsRight: Variants = {
     hidden: { opacity: 0, x: 50 },
-    visible: { opacity: 1, x: 0, transition: { duration: 0.6, ease: "easeOut" } },
+    visible: { opacity: 1, x: 0, transition: { duration: 0.6, ease: [0.25, 0.1, 0.25, 1] } },
   };
 
   return (
