@@ -47,6 +47,8 @@ Here is the folder structure of this app.
 ```bash
 space-portfolio/
   |- app/
+    |-- api/
+    |-- cms/
     |-- apple-icon.png
     |-- favicon.ico
     |-- globals.css
@@ -54,7 +56,9 @@ space-portfolio/
     |-- icon2.png
     |-- layout.tsx
     |-- page.tsx
+    |-- providers.tsx
   |- components/
+    |-- context/
     |-- main/
     |-- sub/
   |- config/
@@ -63,6 +67,7 @@ space-portfolio/
     |-- index.ts
   |- lib/
     |-- motion.ts
+    |-- supabase.ts
     |-- utils.ts
   |- public/
   |- .eslintrc.json
@@ -120,6 +125,7 @@ Useful resources and dependencies that are used in Space Portfolio.
 - [@heroicons/react](https://www.npmjs.com/package/@heroicons/react): ^2.2.0
 - [@react-three/drei](https://www.npmjs.com/package/@react-three/drei): ^10.7.7
 - [@react-three/fiber](https://www.npmjs.com/package/@react-three/fiber): ^9.6.1
+- [@supabase/supabase-js](https://www.npmjs.com/package/@supabase/supabase-js): ^2.106.1
 - [@types/node](https://www.npmjs.com/package/@types/node): ^25
 - [@types/react](https://www.npmjs.com/package/@types/react): 19.2.15
 - [@types/react-dom](https://www.npmjs.com/package/@types/react-dom): 19.2.3
