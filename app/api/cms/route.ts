@@ -1,6 +1,8 @@
 import { NextResponse } from "next/server";
 import { supabaseAdmin } from "@/lib/supabase";
 
+export const dynamic = 'force-dynamic';
+
 const CMS_TABLE = "portfolio_cms";
 
 // GET /api/cms — fetch portfolio data
